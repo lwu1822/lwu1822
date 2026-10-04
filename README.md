@@ -3,8 +3,11 @@ Hi, I'm Lily. I’m a motivated and driven computer science student with a deep 
 I have hands-on experience in full-stack (frontend/backend) development and AI/ML, with additional background in cybersecurity, network engineering, and quality assurance. I’m open to exploring a variety of roles across the technology space.
 
 Experiences:
-- Software Engineering Intern at Northrop Grumman Corporation (2024 and 2025 summer)
-- Software Engineering Intern at Nighthawk Coding Society (2023)
+- Software QA Intern (built LLM agents & software) at Nokia (SR Linux AI & infra team) (Jan. 2026 - Apr. 2026)
+- Software QA Intern (built LLM agents & software) at Nokia (Quality of Service (QoS) team) (Jan. 2026 - Apr. 2026)
+- Software Engineer Intern at Northrop Grumman Corporation (2024 and 2025 summer)
+- Security Engineer Intern at Northrop Grumman Corporation (2023-2024)
+- Software Engineer Intern at Nighthawk Coding Society (2023)
 - National Champion of CyberPatriot XV Cisco Networking Challenge (Cybersecurity and networking competition hosted by the Air and Space Forces Association) 
 - National Second Place of CyberPatriot XVI Finals 
 
